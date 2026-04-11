@@ -4,7 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Estructuras de Datos - CS2031 Team</title>
-    <link rel="stylesheet" href="index.css" />
+
+    <link rel="stylesheet" href="styles/page.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/nav.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/team.css" />
+    <link rel="stylesheet" href="styles/footer.css" />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
@@ -30,15 +37,15 @@
             <ul class="nav__list">
               <li class="nav__item">
                 <!-- BUG #1: este enlace apunta a la seccion equivocada, deberia ser #hero -->
-                <a href="#inicio" class="nav__link">Inicio</a>
+                <a href="#hero" class="nav__link">Inicio</a>
               </li>
               <li class="nav__item">
                 <!-- BUG #2: este enlace apunta a la seccion equivocada, deberia ser #about -->
-                <a href="#sobre" class="nav__link">Acerca de</a>
+                <a href="#about" class="nav__link">Acerca de</a>
               </li>
               <li class="nav__item">
                 <!-- BUG #3: este enlace apunta a la seccion equivocada, deberia ser #team -->
-                <a href="#integrantes" class="nav__link">Equipo</a>
+                <a href="#team" class="nav__link">Equipo</a>
               </li>
             </ul>
           </div>
@@ -49,7 +56,9 @@
         <section id="hero" class="hero">
           <div class="hero__container">
             <div class="hero__content">
-              <h1 class="hero__title">Estructuras de Datos & Algoritmos</h1>
+
+              <h1 id="conflict__error" class="hero__title">Estructuras de Datos & Algoritmos</h1>
+
               <p class="hero__subtitle">
                 Explorando el mundo de los algoritmos y la eficiencia computacional
               </p>
@@ -131,18 +140,23 @@
             </div>
 
             <div class="team__grid">
+
               <!-- INTEGRANTE 1: NESTOR ALONSO DE LA CRUZ GOMEZ -->
+
               <div class="team-card">
                 <div class="team-card__image">
                   <!-- Aquí tu foto de perfil (URL de GitHub u otra imagen) -->
                   <img
+
                     src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1jWXsYTijwUVsko7IiuJAoTJRcs1Z9Gb2ew&s"
                     alt="NESTOR ALONSO DE LA CRUZ GOMEZ"
+
                     class="team-card__photo"
                   />
                 </div>
                 <div class="team-card__content">
                   <!-- Aquí tu nombre completo -->
+
                   <h3 class="team-card__name">NESTOR ALONSO DE LA CRUZ GOMEZ</h3>
                   <!-- Aquí tu especialidad o rol -->
                   <p class="team-card__role">DEVELOPER</p>
@@ -150,6 +164,8 @@
                     <!-- Reemplaza # con tu URL de GitHub -->
                     <a
                       href="https://github.com/nestordelacruz-cpu/GRUPO-_4.git"
+
+
                       class="team-card__social-link team-card__social-link--github"
                     >
                       <i class="fab fa-github"></i>
@@ -164,6 +180,66 @@
                   </div>
                 </div>
               </div>
+
+
+              <!-- INTEGRANTE 2: Reemplaza con tus datos -->
+              <div class="team-card">
+                <div class="team-card__image">
+                  <img
+                    src="https://picsum.photos/300/300?random=2"
+                    alt="Nombre Integrante 2"
+                    class="team-card__photo"
+                  />
+                </div>
+                <div class="team-card__content">
+                  <h3 class="team-card__name">Nombre Integrante 2</h3>
+                  <p class="team-card__role">Tu Especialidad</p>
+                  <div class="team-card__social">
+                    <a
+                      href="#"
+                      class="team-card__social-link team-card__social-link--github"
+                    >
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a
+                      href="#"
+                      class="team-card__social-link team-card__social-link--linkedin"
+                    >
+                      <i class="fab fa-linkedin"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- INTEGRANTE 3: Reemplaza con tus datos -->
+              <div class="team-card">
+                <div class="team-card__image">
+                  <img
+                    src="https://picsum.photos/300/300?random=3"
+                    alt="Nombre Integrante 3"
+                    class="team-card__photo"
+                  />
+                </div>
+                <div class="team-card__content">
+                  <h3 class="team-card__name">Nombre Integrante 3</h3>
+                  <p class="team-card__role">Tu Especialidad</p>
+                  <div class="team-card__social">
+                    <a
+                      href="#"
+                      class="team-card__social-link team-card__social-link--github"
+                    >
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a
+                      href="#"
+                      class="team-card__social-link team-card__social-link--linkedin"
+                    >
+                      <i class="fab fa-linkedin"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
             </div>
           </div>
         </section>

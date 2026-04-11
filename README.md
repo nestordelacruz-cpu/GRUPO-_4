@@ -1,3 +1,4 @@
+
 # 🚀 Hackatón 0 – CS2031
 
 ¡Bienvenidos! 🎉
@@ -6,6 +7,7 @@ Desde el curso **CS2031** les damos una cordial bienvenida al ciclo **2026-1**. 
 ## 🤔 ¿Qué trae esta Hackatón?
 
 Esta **Hackatón 0** es una primera muestra del concepto de hackatones. Los equipos son de **exactamente 3 integrantes** y el proyecto tiene varios bugs intencionales para resolver. El foco es el mismo de siempre:
+
 
 > **Git + GitHub + HTML + CSS + trabajo en equipo**
 
@@ -23,7 +25,9 @@ Los equipos son de **3 integrantes fijos**. Cada uno tendrá un rol claro:
 - Otros que lideren 🧭
 - Y otros que ejecuten rápido ⚡
 
+
 Coordínense bien antes de empezar a pushear cambios. El repositorio incluye **GitHub Actions** que corren automáticamente: una valida el HTML y los enlaces en cada PR, y otra despliega la página en GitHub Pages en cada push a `main`.
+
 
 ---
 
@@ -37,7 +41,9 @@ Un TA (que no diremos quién 🤫) volvió a meter mano en el repositorio y romp
 
 ## 👑 Organización del equipo
 
+
 - Elijan un **líder de equipo** que cree el repositorio a partir de la plantilla `cs2031-2026-1-hackathon-0` (asegurándose de incluir **todas las ramas**).
+
 - El líder da acceso de colaborador a los otros 2 integrantes.
 - Cada integrante trabaja en **su propia rama** (`feat/member-nombre`) y abre un **PR** para que el líder lo revise y acepte.
 - Los conflictos se resuelven en equipo, **no individualmente**.
@@ -118,6 +124,7 @@ Los 3 links del menú apuntan a IDs incorrectos:
 
 ---
 
+
 ### ✅ Publicado en GitHub Pages
 
 El deploy es **automático** gracias al workflow `.github/workflows/deploy.yml`. Cada push a `main` despliega la página sin configuración manual.
@@ -128,6 +135,7 @@ Solo necesitan habilitarlo una vez en la configuración del repositorio:
 3. A partir de ahí, cada merge a `main` despliega automáticamente
 
 La URL del sitio aparece en la pestaña **Environments → github-pages** del repositorio.
+
 
 ---
 
@@ -174,6 +182,7 @@ La tarea del equipo es **resolver esto manualmente**, eliminando los marcadores 
 | `clean-css` | 1 integrante | CSS modular | 1 PR |
 | `navbar-fix` | 1 integrante | Corrección de enlaces | 1 PR |
 
+
 > El líder puede asignar las ramas `clean-css`, `navbar-fix` como tareas a distintos integrantes del equipo.
 
 ## ⚙️ GitHub Actions incluidas
@@ -188,6 +197,7 @@ La tarea del equipo es **resolver esto manualmente**, eliminando los marcadores 
 - Verifica que todos los `href="#..."` del HTML apunten a un `id` que realmente existe — el PR **no podrá mergearse** si el navbar tiene links rotos
 
 **`deploy.yml`** despliega automáticamente la página en GitHub Pages tras cada merge a `main` (TODO).
+
 
 ---
 
